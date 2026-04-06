@@ -1,0 +1,21 @@
+how to scale project 
+how to manage login session in react frontend only 
+how to manage if jwt token expires 
+how to inject multiple beans 
+how to index fetch fast 
+react hooks 
+redux store 
+component lifecycle methos 
+lifting state up 
+props drilling 
+context api 
+wrtie api
+
+project use case 
+project er diagram 
+project architecture 
+ 
+
+aws notes 
+ec2 instance 
+versel deployment 
